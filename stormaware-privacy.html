@@ -1,16 +1,82 @@
-StormAware Drive Privacy Policy
-Effective date: 12/9/2026
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StormAware Drive Privacy Policy</title>
+  <style>
+    body {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem;
+      font: 1rem/1.65 system-ui, sans-serif;
+      color: #172238;
+      background: #fff;
+    }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; }
+    a { color: #0759ad; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>StormAware Drive Privacy Policy</h1>
+    <p><strong>Effective date:</strong> December 9, 2026</p>
 
-This policy explains how StormAware Drive, listed as RoadCast during testing, handles information when you use the Android app or its Android Auto features.
-Location, destinations, and routes
-With your permission, StormAware Drive uses your device’s location to provide navigation, route weather, and nearby alerts. Depending on the feature, the app sends location coordinates or destination queries to mapping, routing, weather, or alert providers. When the app uses our Supabase routing function, the function forwards the trip’s origin and destination coordinates and routing preferences to Google Routes.
-Microphone and voice features
-When you use VOICE DEST, StormAware Drive passes microphone audio to Android’s speech recognition service to interpret your request. Depending on your device and recognition provider, speech may be processed off-device. Recognized destination text may be sent to a place-search service to find the destination you requested.
+    <p>This policy explains how StormAware Drive, listed as RoadCast
+      during testing, handles information when you use the Android app
+      or its Android Auto features.</p>
 
-When an announcement needs to be generated using ElevenLabs, our voice function sends the announcement text, a voice identifier, and generation settings to ElevenLabs. This function does not send your microphone recording to ElevenLabs. Generated announcement audio may be cached on your device for reuse.
-Storage and retention
-StormAware Drive stores settings and may cache generated announcement audio on your device. Our routing and voice functions do not save trip requests or announcement text to a database or file, but they may log excerpts of provider error responses. Supabase’s standard retention period for these logs on our current plan is one day.
+    <h2>Location, destinations, and routes</h2>
+    <p>With your permission, StormAware Drive uses your device’s location
+      to provide navigation, route weather, and nearby alerts. Depending
+      on the feature, it sends location coordinates or destination queries
+      to mapping, routing, weather, or alert providers. When the app uses
+      our Supabase routing function, the function forwards the trip’s
+      origin and destination coordinates and routing preferences to
+      Google Routes.</p>
 
-When StormAware Drive uses ElevenLabs to generate an announcement, ElevenLabs retains the submitted text and generated audio by default, as described in its Privacy Policy. ElevenLabs does not publish a fixed retention period for Text to Speech. Deleting a generation from history does not necessarily remove related logs or backup copies immediately. StormAware Drive does not send your microphone recordings to ElevenLabs.
+    <h2>Microphone and voice features</h2>
+    <p>When you use Voice Dest, StormAware Drive passes microphone audio
+      to Android’s speech recognition service to interpret your request.
+      Depending on your device and recognition provider, speech may be
+      processed off-device. Recognized destination text may be sent to a
+      place-search service to find the destination you requested.</p>
 
-For questions about retention or to request deletion of information associated with your use of StormAware Drive, contact mhopewell41@yahoo.com.
+    <p>When an announcement is generated using ElevenLabs, our voice
+      function sends the text to be spoken, a voice identifier, and
+      generation settings to ElevenLabs. This function does not send
+      your microphone recording to ElevenLabs.</p>
+
+    <h2>Storage and retention</h2>
+    <p>StormAware Drive stores settings and saved places on your device
+      and may cache generated announcement audio for reuse. Our deployed
+      routing and voice functions do not write trip requests or
+      announcement text to a database or file, but they may log excerpts
+      of provider error responses. Supabase’s standard log retention on
+      our current plan is one day.</p>
+
+    <p>ElevenLabs retains submitted text and generated audio by default
+      under its <a href="https://elevenlabs.io/privacy-policy">Privacy
+      Policy</a>. It does not publish a fixed retention period for
+      Text to Speech. Deleting a generation from history does not
+      necessarily remove related logs or backup copies immediately.</p>
+
+    <h2>Your choices and privacy requests</h2>
+    <p>You can manage StormAware Drive’s location and microphone
+      permissions in Android Settings. Turning off a permission may
+      limit features that rely on it.</p>
+
+    <p>To remove cached announcement audio, go to StormAware Drive’s
+      storage settings in Android and choose <strong>Clear cache</strong>.
+      To remove locally saved settings and places, choose
+      <strong>Clear storage</strong>. Clearing app storage resets the app
+      on your device and does not delete records held by outside
+      services.</p>
+
+    <p>For privacy questions or to request deletion of information
+      associated with your use of StormAware Drive, email
+      <a href="mailto:mhopewell41@yahoo.com">mhopewell41@yahoo.com</a>.</p>
+  </main>
+</body>
+</html>
